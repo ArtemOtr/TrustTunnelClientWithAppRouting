@@ -8,7 +8,7 @@ import java.util.ArrayDeque
 import java.util.Queue
 import com.adguard.trusttunnel.AppNotifier
 import com.adguard.trusttunnel.Logger
-import com.adguard.trusttunnel.VpnService
+import com.adguard.trusttunnel.AppRoutingVpnService as VpnService
 import io.flutter.plugin.common.EventChannel
 import java.io.File
 

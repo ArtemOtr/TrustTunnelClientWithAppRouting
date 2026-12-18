@@ -285,5 +285,29 @@
   },
   "updateAvailable": "Update available",
   "tryAgain": "Try again",
-  "general": "General"
+  "general": "General",
+  "appRouting": "App routing",
+  "appRoutingDescription": "Choose which apps enter the VPN. Domain/IP rules still apply inside the tunnel. This setting is shared by all servers.",
+  "appRoutingBypass": "Selected apps bypass VPN",
+  "appRoutingOnly": "Only selected apps use VPN",
+  "appRoutingSearch": "Search by name or package",
+  "appRoutingSystem": "Show system apps",
+  "appRoutingSelected": "Selected: {count}",
+  "appRoutingClear": "Clear selection",
+  "appRoutingEmptyOnly": "Select at least one app. An empty VPN allowlist cannot be saved.",
+  "appRoutingNoApps": "No apps found",
+  "appRoutingReconnect": "After saving, disconnect and reconnect VPN to apply changes.",
+  "appRoutingSaved": "Saved. Reconnect VPN to apply app routing.",
+  "appRoutingSaveError": "Could not save. Check the selection and try again.",
+  "appRoutingLoadError": "Could not load apps or routing settings.",
+  "appRoutingRetry": "Retry",
+  "appRoutingDiscard": "Discard app routing changes?",
+  "appRoutingDiscardAction": "Discard",
+  "@appRoutingSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

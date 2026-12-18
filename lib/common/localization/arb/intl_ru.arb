@@ -57,5 +57,29 @@
   "upToDate": "У вас последняя версия",
   "updateAction": "Обновить",
   "updateAvailable": "Доступно обновление",
-  "tryAgain": "Попробовать снова"
+  "tryAgain": "Попробовать снова",
+  "appRouting": "Маршрутизация приложений",
+  "appRoutingDescription": "Выберите, какие приложения попадают в VPN. Внутри туннеля продолжают действовать правила доменов/IP. Настройка общая для всех серверов.",
+  "appRoutingBypass": "Выбранные обходят VPN",
+  "appRoutingOnly": "Только выбранные через VPN",
+  "appRoutingSearch": "Поиск по названию или пакету",
+  "appRoutingSystem": "Показать системные приложения",
+  "appRoutingSelected": "Выбрано: {count}",
+  "appRoutingClear": "Очистить выбор",
+  "appRoutingEmptyOnly": "Выберите хотя бы одно приложение. Пустой список для VPN сохранить нельзя.",
+  "appRoutingNoApps": "Приложения не найдены",
+  "appRoutingReconnect": "После сохранения отключите и снова подключите VPN, чтобы применить изменения.",
+  "appRoutingSaved": "Сохранено. Переподключите VPN для применения маршрутизации.",
+  "appRoutingSaveError": "Не удалось сохранить. Проверьте выбор и попробуйте ещё раз.",
+  "appRoutingLoadError": "Не удалось загрузить приложения или настройки.",
+  "appRoutingRetry": "Повторить",
+  "appRoutingDiscard": "Отменить изменения маршрутизации?",
+  "appRoutingDiscardAction": "Не сохранять",
+  "@appRoutingSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
 }

@@ -1,0 +1,11 @@
+plugins {
+    id 'org.jetbrains.kotlin.jvm' version '2.2.20'
+}
+repositories { mavenCentral() }
+dependencies { testImplementation 'org.jetbrains.kotlin:kotlin-test-junit:2.2.20' }
+kotlin { jvmToolchain(17) }
+sourceSets.main.kotlin {
+    srcDir '../../plugins/vpn_plugin/android/src/main/kotlin'
+    include '**/AppRoutingPolicy.kt'
+}
+test { testLogging { events 'passed', 'failed', 'skipped' } }

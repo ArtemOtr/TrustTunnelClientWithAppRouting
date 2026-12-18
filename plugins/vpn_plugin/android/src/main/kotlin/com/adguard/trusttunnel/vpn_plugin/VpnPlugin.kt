@@ -30,6 +30,8 @@ class VpnPlugin :
     private var stateChannel: EventChannel? = null
     private var queryLogChannel: EventChannel? = null
     
+    private var appRoutingChannel: AppRoutingChannel? = null
+
     private lateinit var vpnImpl: NativeVpnImpl
 
     private lateinit var deepLinkImpl: DeepLinkImpl
@@ -44,6 +46,7 @@ class VpnPlugin :
         val messenger: BinaryMessenger = binding.binaryMessenger
 
         vpnImpl = NativeVpnImpl(appContext)
+        appRoutingChannel = AppRoutingChannel(appContext, messenger)
 
         IVpnManager.setUp(messenger, this)
 
@@ -65,6 +68,8 @@ class VpnPlugin :
     }
 
     override fun onDetachedFromEngine(binding: FlutterPlugin.FlutterPluginBinding) {
+        appRoutingChannel?.dispose()
+        appRoutingChannel = null
         stateChannel?.setStreamHandler(null)
         queryLogChannel?.setStreamHandler(null)
         stateChannel = null
@@ -108,6 +113,7 @@ class VpnPlugin :
     }
 
     override fun start(config: String, fallIntoRecovery: Boolean) {
+        AppRoutingStore(appContext).validate()
         val act = activity
         if (act != null) {
             val prepare = AndroidVpnService.prepare(act)

@@ -6,6 +6,7 @@ import 'package:trusttunnel/common/localization/localization.dart';
 import 'package:trusttunnel/common/router/app_routes.dart';
 import 'package:trusttunnel/common/utils/url_utils.dart';
 import 'package:trusttunnel/feature/settings/app_logging/widgets/app_logging_screen.dart';
+import 'package:trusttunnel/feature/settings/app_routing/app_routing_screen.dart';
 import 'package:trusttunnel/feature/settings/app_version_and_updating/widgets/app_version_screen.dart';
 import 'package:trusttunnel/feature/settings/excluded_routes/widgets/excluded_routes_screen.dart';
 import 'package:trusttunnel/feature/settings/launch_and_connection/widgets/launch_and_connection_screen.dart';
@@ -39,6 +40,11 @@ class SettingsScreen extends StatelessWidget {
                   CustomArrowListTile(
                     title: context.ln.launchAndConnection,
                     onTap: () => _pushLaunchAndConnectionScreen(context),
+                  ),
+                if (defaultTargetPlatform == TargetPlatform.android)
+                  CustomArrowListTile(
+                    title: context.ln.appRouting,
+                    onTap: () => context.push(const AppRoutingScreen()),
                   ),
                 CustomArrowListTile(
                   title: context.ln.excludedRoutes,
